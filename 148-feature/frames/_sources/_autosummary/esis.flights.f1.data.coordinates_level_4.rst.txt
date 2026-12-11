@@ -1,0 +1,8 @@
+coordinates\_level\_4
+=====================
+
+.. currentmodule:: esis.flights.f1.data
+
+.. autofunction:: esis.flights.f1.data.coordinates_level_4
+
+    .. autolink-examples:: esis.flights.f1.data.coordinates_level_4

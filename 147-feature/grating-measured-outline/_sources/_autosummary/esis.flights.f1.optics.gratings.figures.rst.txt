@@ -1,0 +1,34 @@
+figures
+=======
+
+.. automodule:: esis.flights.f1.optics.gratings.figures
+
+    
+    
+    
+
+    
+    
+    .. rubric:: Functions
+
+    .. autosummary::
+      :toctree:
+      :template: function_custom.rst
+    
+      aperture_measurement
+      figure_measurement
+    
+    
+
+    
+    
+    
+
+    
+    
+    
+
+    
+    
+    
+

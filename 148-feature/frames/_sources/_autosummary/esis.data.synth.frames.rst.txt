@@ -1,0 +1,8 @@
+frames
+======
+
+.. currentmodule:: esis.data.synth
+
+.. autofunction:: esis.data.synth.frames
+
+    .. autolink-examples:: esis.data.synth.frames

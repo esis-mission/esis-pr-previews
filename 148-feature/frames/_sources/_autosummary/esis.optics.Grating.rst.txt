@@ -1,0 +1,69 @@
+Grating
+=======
+
+.. currentmodule:: esis.optics
+
+.. autoclass:: esis.optics.Grating
+    :members:
+    :show-inheritance:
+    :inherited-members:
+    :undoc-members:
+    :member-order: groupwise
+
+    
+    
+    .. rubric:: Attributes
+
+    .. autosummary::
+    
+      ~Grating.angle_aperture
+      ~Grating.angle_input
+      ~Grating.angle_output
+      ~Grating.azimuth
+      ~Grating.distance_apex
+      ~Grating.distance_edge_inner
+      ~Grating.distance_edge_outer
+      ~Grating.distance_radial
+      ~Grating.halfwidth_inner
+      ~Grating.halfwidth_outer
+      ~Grating.manufacturing_number
+      ~Grating.material
+      ~Grating.microroughness
+      ~Grating.pitch
+      ~Grating.roll
+      ~Grating.roughness
+      ~Grating.rulings
+      ~Grating.sag
+      ~Grating.serial_number
+      ~Grating.shape
+      ~Grating.slope_error
+      ~Grating.surface
+      ~Grating.transformation
+      ~Grating.translation
+      ~Grating.vertices
+      ~Grating.width_border
+      ~Grating.width_border_inner
+      ~Grating.width_edge_inner
+      ~Grating.width_edge_outer
+      ~Grating.yaw
+    
+    
+
+    
+    
+    .. rubric:: Methods
+
+    .. autosummary::
+    
+      ~Grating.__init__
+      ~Grating.replace
+      ~Grating.to_string
+    
+    
+
+    
+    .. rubric:: Inheritance Diagram
+
+    .. inheritance-diagram:: esis.optics.Grating
+        :parts: 1
+    
