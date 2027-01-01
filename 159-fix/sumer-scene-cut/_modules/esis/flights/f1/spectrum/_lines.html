@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>esis.flights.f1.spectrum._lines &#8212; ESIS  documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  
+  <link href="../../../../../_static/styles/theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
+<link href="../../../../../_static/styles/pydata-sphinx-theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
+
+    <link rel="stylesheet" type="text/css" href="../../../../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../../../../../_static/graphviz.css?v=4ae1632d" />
+    <link rel="stylesheet" type="text/css" href="../../../../../_static/jupyter-sphinx.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../../_static/thebelab.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../../_static/sphinx-codeautolink.css?v=b2176991" />
+  
+  
+  <script defer src="../../../../../_static/scripts/fontawesome.js?digest=366ec14ee10bffa6bf17"></script>
+  
+  <link rel=preload as=script href="../../../../../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17">
+<link rel=preload as=script href="../../../../../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17">
+
+    <script src="../../../../../_static/documentation_options.js?v=5929fcd5"></script>
+    <script src="../../../../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../../../../_static/thebelab-helper.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@jupyter-widgets/html-manager@^1.0.1/dist/embed-amd.js"></script>
+    <script crossorigin="anonymous" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
+            </script>
+    <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-CQ9NDQQWKM"></script>
+    <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){dataLayer.push(arguments);}
+                gtag('js', new Date());
+                gtag('config', 'G-CQ9NDQQWKM');
+            </script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/esis/flights/f1/spectrum/_lines';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="../../../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../../../../../_static/searchtools.js"></script>
+    <script src="../../../../../_static/language_data.js"></script>
+    <script src="../../../../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  
+  <dialog id="pst-search-dialog" tabindex="-1">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../../../../_static/logo_black.png" class="logo__image only-light" alt="ESIS  documentation - Home"/>
+    <img src="../../../../../_static/logo_white.png" class="logo__image only-dark pst-js-only" alt="ESIS  documentation - Home"/>
+  
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                aria-controls="pst-nav-more-links">
+                    Contents
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../../reports/requirements.html">
+    Mission Requirements
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../../reports/point-spread-function.html">
+    Point-Spread Function
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../../reports/throughput.html">
+    Throughput
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../../reports/aia-image-simulation.html">
+    Image Simulation
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../../reports/level-0.html">
+    Level-0 Dataset
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../../reports/level-1.html">
+    Level-1 Dataset
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../../reports/distortion-fit.html">
+    Distortion fit
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../../reports/mart-iris.html">
+    Inverting IRIS Observations with MART
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../../reports/f2/design.html">
+    Design & Specifications
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../../reports/f2/primary.html">
+    Primary Mirror
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../../reports/f2/grating.html">
+    Grating Specifications
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../../reports/f2/coating.html">
+    Coating Study
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../../reports/f2/synthetic-image.html">
+    Synthetic ESIS-II Images
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../../_autosummary/esis.html">
+    esis
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../../roadmap.html">
+    Roadmap
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/esis-mission/esis" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://pypi.org/project/euv-snapshot-imaging-spectrograph/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../../reports/requirements.html">
+    Mission Requirements
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../../reports/point-spread-function.html">
+    Point-Spread Function
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../../reports/throughput.html">
+    Throughput
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../../reports/aia-image-simulation.html">
+    Image Simulation
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../../reports/level-0.html">
+    Level-0 Dataset
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../../reports/level-1.html">
+    Level-1 Dataset
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../../reports/distortion-fit.html">
+    Distortion fit
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../../reports/mart-iris.html">
+    Inverting IRIS Observations with MART
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../../reports/f2/design.html">
+    Design & Specifications
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../../reports/f2/primary.html">
+    Primary Mirror
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../../reports/f2/grating.html">
+    Grating Specifications
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../../reports/f2/coating.html">
+    Coating Study
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../../reports/f2/synthetic-image.html">
+    Synthetic ESIS-II Images
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../../_autosummary/esis.html">
+    esis
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../../roadmap.html">
+    Roadmap
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/esis-mission/esis" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://pypi.org/project/euv-snapshot-imaging-spectrograph/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../../../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../../../../index.html" class="nav-link">Module code</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">esis.flights.f1.spectrum._lines</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for esis.flights.f1.spectrum._lines</h1><div class="highlight"><pre>
+<span></span><span class="sd">"""The spectral lines observed during this flight, computed from CHIANTI."""</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">Sequence</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">pathlib</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">astropy.units</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">u</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">named_arrays</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">na</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">fiasco</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">utu</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">esis</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">esis._caching</span><span class="w"> </span><span class="kn">import</span> <span class="n">versions</span>
+
+<span class="n">__all__</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="s2">"lines"</span><span class="p">,</span>
+<span class="p">]</span>
+
+
+<div class="viewcode-block" id="lines">
+<a class="viewcode-back" href="../../../../../_autosummary/esis.flights.f1.spectrum.lines.html#esis.flights.f1.spectrum.lines">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">lines</span><span class="p">(</span>
+    <span class="n">ions</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"He 1"</span><span class="p">,</span> <span class="s2">"O 3"</span><span class="p">,</span> <span class="s2">"O 4"</span><span class="p">,</span> <span class="s2">"Mg 10"</span><span class="p">,</span> <span class="s2">"O 5"</span><span class="p">),</span>
+    <span class="n">wavelength_min</span><span class="p">:</span> <span class="n">u</span><span class="o">.</span><span class="n">Quantity</span> <span class="o">=</span> <span class="mi">580</span> <span class="o">*</span> <span class="n">u</span><span class="o">.</span><span class="n">AA</span><span class="p">,</span>
+    <span class="n">wavelength_max</span><span class="p">:</span> <span class="n">u</span><span class="o">.</span><span class="n">Quantity</span> <span class="o">=</span> <span class="mi">635</span> <span class="o">*</span> <span class="n">u</span><span class="o">.</span><span class="n">AA</span><span class="p">,</span>
+    <span class="n">fraction_min</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.1</span><span class="p">,</span>
+    <span class="n">temperature</span><span class="p">:</span> <span class="kc">None</span> <span class="o">|</span> <span class="n">na</span><span class="o">.</span><span class="n">AbstractScalar</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">emission_measure</span><span class="p">:</span> <span class="kc">None</span> <span class="o">|</span> <span class="n">na</span><span class="o">.</span><span class="n">AbstractScalar</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">pressure</span><span class="p">:</span> <span class="n">u</span><span class="o">.</span><span class="n">Quantity</span> <span class="o">=</span> <span class="mf">1e15</span> <span class="o">*</span> <span class="n">u</span><span class="o">.</span><span class="n">K</span> <span class="o">/</span> <span class="n">u</span><span class="o">.</span><span class="n">cm</span><span class="o">**</span><span class="mi">3</span><span class="p">,</span>
+    <span class="n">abundance</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"sun_coronal_2012_schmelz_ext"</span><span class="p">,</span>
+    <span class="n">axis_temperature</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"temperature"</span><span class="p">,</span>
+    <span class="n">axis_line</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"line"</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">na</span><span class="o">.</span><span class="n">FunctionArray</span><span class="p">[</span><span class="n">na</span><span class="o">.</span><span class="n">CartesianNdVectorArray</span><span class="p">,</span> <span class="n">na</span><span class="o">.</span><span class="n">ScalarArray</span><span class="p">]:</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">"""</span>
+<span class="sd">    Compute the brightest spectral lines of the ions observed during this flight.</span>
+
+<span class="sd">    The lines are computed from the CHIANTI atomic database</span>
+<span class="sd">    :cite:p:`Dere1997` with :func:`utu.spectrum.lines`,</span>
+<span class="sd">    and each is given with the photons it emits for each photon of the</span>
+<span class="sd">    brightest line of its ion.</span>
+<span class="sd">    The lines of an ion are emitted by the same plasma, so they are images</span>
+<span class="sd">    of one scene at several wavelengths, in these ratios.</span>
+
+<span class="sd">    The defaults give the seven lines which dominate the images of this</span>
+<span class="sd">    flight, emitted by the quiet Sun:</span>
+<span class="sd">    :math:`\text{He\,I}\;584\,\AA`,</span>
+<span class="sd">    :math:`\text{O\,III}\;600\,\AA`,</span>
+<span class="sd">    :math:`\text{O\,IV}\;608` and :math:`610\,\AA`,</span>
+<span class="sd">    :math:`\text{Mg\,X}\;610` and :math:`625\,\AA`,</span>
+<span class="sd">    and :math:`\text{O\,V}\;630\,\AA`.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    ions</span>
+<span class="sd">        The ions to compute the lines of, named as :mod:`fiasco` names them.</span>
+<span class="sd">    wavelength_min</span>
+<span class="sd">        The shortest wavelength of the lines to compute.</span>
+<span class="sd">    wavelength_max</span>
+<span class="sd">        The longest wavelength of the lines to compute.</span>
+<span class="sd">    fraction_min</span>
+<span class="sd">        The photons which a line must emit for each photon of the brightest</span>
+<span class="sd">        line of its ion to be included.</span>
+<span class="sd">        The default includes the lines brighter than a tenth of the brightest</span>
+<span class="sd">        line of their ion.</span>
+<span class="sd">    temperature</span>
+<span class="sd">        The temperatures of the plasma, along `axis_temperature`.</span>
+<span class="sd">        If :obj:`None` (the default), the temperatures of the quiet Sun, and</span>
+<span class="sd">        `emission_measure` must be :obj:`None` as well, see the notes.</span>
+<span class="sd">    emission_measure</span>
+<span class="sd">        How much plasma there is at each temperature,</span>
+<span class="sd">        :math:`\int n_e n_H \, dh`, along `axis_temperature`,</span>
+<span class="sd">        as :func:`utu.spectrum.lines` takes it.</span>
+<span class="sd">        If :obj:`None` (the default), the emission measure of the quiet Sun,</span>
+<span class="sd">        and `temperature` must be :obj:`None` as well, see the notes.</span>
+<span class="sd">    pressure</span>
+<span class="sd">        The constant pressure of the plasma, :math:`n_e T`,</span>
+<span class="sd">        which sets the density of its electrons at each temperature.</span>
+<span class="sd">    abundance</span>
+<span class="sd">        The abundances of the elements, by their name in :mod:`fiasco`.</span>
+<span class="sd">        The default is the abundances of the corona measured by</span>
+<span class="sd">        :cite:t:`Schmelz2012`.</span>
+<span class="sd">    axis_temperature</span>
+<span class="sd">        The name of the axis of `temperature` and `emission_measure`.</span>
+<span class="sd">    axis_line</span>
+<span class="sd">        The name of the axis along the lines of the result.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    :</span>
+<span class="sd">        The lines, along `axis_line`, in order of their wavelength.</span>
+<span class="sd">        The inputs are laid out as :func:`utu.spectrum.lines` lays them out,</span>
+<span class="sd">        a vector of the rest wavelength and the ion of each line,</span>
+<span class="sd">        and the outputs are the photons which each line emits for each photon</span>
+<span class="sd">        of the brightest line of its ion, so the output of that line is 1.</span>
+
+<span class="sd">    Raises</span>
+<span class="sd">    ------</span>
+<span class="sd">    ValueError</span>
+<span class="sd">        If only one of `temperature` and `emission_measure` is given,</span>
+<span class="sd">        if one of the ions emits no line between `wavelength_min` and</span>
+<span class="sd">        `wavelength_max`,</span>
+<span class="sd">        or if the lines of one of the ions cannot be computed at one of the</span>
+<span class="sd">        temperatures.</span>
+
+<span class="sd">    Notes</span>
+<span class="sd">    -----</span>
+<span class="sd">    The quiet Sun of the defaults is the differential emission measure of</span>
+<span class="sd">    the quiet Sun in the CHIANTI database, which was found from the</span>
+<span class="sd">    average quiet Sun of :cite:t:`Vernazza1978`.</span>
+<span class="sd">    It is tabulated at temperatures evenly spaced in their logarithm,</span>
+<span class="sd">    and the emission measure at each is the differential emission measure</span>
+<span class="sd">    across the bin around it.</span>
+
+<span class="sd">    Two lines which decay from the same level, as the two of</span>
+<span class="sd">    :math:`\text{O\,IV}` do, are emitted in the same ratio by any plasma.</span>
+<span class="sd">    The ratio of any other two depends on the temperatures and the pressure</span>
+<span class="sd">    of the plasma: hardly for the two lines of :math:`\text{Mg\,X}`,</span>
+<span class="sd">    and by more than a factor of two for some of the lines of</span>
+<span class="sd">    :math:`\text{O\,IV}` which the default of `fraction_min` leaves out.</span>
+
+<span class="sd">    The lines of the defaults take about ten seconds to compute, so they are</span>
+<span class="sd">    cached with ``esis.memory``.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    Print the lines of the defaults, with the ion and the rest wavelength of</span>
+<span class="sd">    each, and the photons it emits for each photon of the brightest line of</span>
+<span class="sd">    its ion.</span>
+
+<span class="sd">    .. jupyter-execute::</span>
+
+<span class="sd">        import esis</span>
+
+<span class="sd">        lines = esis.flights.f1.spectrum.lines()</span>
+
+<span class="sd">        wavelength = lines.inputs.components["wavelength"]</span>
+<span class="sd">        ion = lines.inputs.components["ion"]</span>
+
+<span class="sd">        for i in range(lines.shape["line"]):</span>
+<span class="sd">            index = dict(line=i)</span>
+<span class="sd">            print(</span>
+<span class="sd">                f"{ion[index].ndarray:&lt;5}"</span>
+<span class="sd">                f" {wavelength[index].ndarray:8.3f}"</span>
+<span class="sd">                f" {lines.outputs[index].ndarray:.4f}"</span>
+<span class="sd">            )</span>
+<span class="sd">    """</span>
+    <span class="k">if</span> <span class="p">(</span><span class="n">temperature</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">)</span> <span class="o">!=</span> <span class="p">(</span><span class="n">emission_measure</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">):</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
+            <span class="s2">"`temperature` and `emission_measure` describe one plasma, so "</span>
+            <span class="s2">"they should both be given or both be `None`, but only one of "</span>
+            <span class="s2">"them is given."</span>
+        <span class="p">)</span>
+    <span class="k">if</span> <span class="n">temperature</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">temperature</span><span class="p">,</span> <span class="n">emission_measure</span> <span class="o">=</span> <span class="n">_quiet_sun</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="n">axis_temperature</span><span class="p">)</span>
+
+    <span class="n">temperature</span> <span class="o">=</span> <span class="n">temperature</span><span class="o">.</span><span class="n">explicit</span>
+    <span class="n">emission_measure</span> <span class="o">=</span> <span class="n">na</span><span class="o">.</span><span class="n">broadcast_to</span><span class="p">(</span><span class="n">emission_measure</span><span class="p">,</span> <span class="n">temperature</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
+
+    <span class="c1"># an ion given twice is computed once, or its lines would be counted twice</span>
+    <span class="n">ions</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="nb">dict</span><span class="o">.</span><span class="n">fromkeys</span><span class="p">(</span><span class="n">ions</span><span class="p">))</span>
+
+    <span class="c1"># The cache is keyed on the numbers of a quantity and not on its units,</span>
+    <span class="c1"># so each quantity is given in one unit, whichever it was given in.</span>
+    <span class="n">transitions</span> <span class="o">=</span> <span class="n">_transitions</span><span class="p">(</span>
+        <span class="n">ions</span><span class="o">=</span><span class="n">ions</span><span class="p">,</span>
+        <span class="n">wavelength_min</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">wavelength_min</span><span class="o">.</span><span class="n">to_value</span><span class="p">(</span><span class="n">u</span><span class="o">.</span><span class="n">AA</span><span class="p">)),</span>
+        <span class="n">wavelength_max</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">wavelength_max</span><span class="o">.</span><span class="n">to_value</span><span class="p">(</span><span class="n">u</span><span class="o">.</span><span class="n">AA</span><span class="p">)),</span>
+        <span class="n">temperature</span><span class="o">=</span><span class="n">temperature</span><span class="o">.</span><span class="n">ndarray</span><span class="o">.</span><span class="n">to_value</span><span class="p">(</span><span class="n">u</span><span class="o">.</span><span class="n">K</span><span class="p">),</span>
+        <span class="n">emission_measure</span><span class="o">=</span><span class="n">emission_measure</span><span class="o">.</span><span class="n">ndarray</span><span class="o">.</span><span class="n">to_value</span><span class="p">(</span><span class="mi">1</span> <span class="o">/</span> <span class="n">u</span><span class="o">.</span><span class="n">cm</span><span class="o">**</span><span class="mi">5</span><span class="p">),</span>
+        <span class="n">pressure</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">pressure</span><span class="o">.</span><span class="n">to_value</span><span class="p">(</span><span class="n">u</span><span class="o">.</span><span class="n">K</span> <span class="o">/</span> <span class="n">u</span><span class="o">.</span><span class="n">cm</span><span class="o">**</span><span class="mi">3</span><span class="p">)),</span>
+        <span class="n">abundance</span><span class="o">=</span><span class="n">abundance</span><span class="p">,</span>
+        <span class="n">versions</span><span class="o">=</span><span class="n">versions</span><span class="p">(</span><span class="s2">"fiasco"</span><span class="p">,</span> <span class="s2">"utu"</span><span class="p">)</span> <span class="o">|</span> <span class="n">_database</span><span class="p">(),</span>
+        <span class="n">axis_temperature</span><span class="o">=</span><span class="n">axis_temperature</span><span class="p">,</span>
+        <span class="n">axis_line</span><span class="o">=</span><span class="n">axis_line</span><span class="p">,</span>
+    <span class="p">)</span>
+
+    <span class="n">wavelength</span> <span class="o">=</span> <span class="n">transitions</span><span class="o">.</span><span class="n">inputs</span><span class="o">.</span><span class="n">components</span><span class="p">[</span><span class="s2">"wavelength"</span><span class="p">]</span>
+    <span class="n">ion</span> <span class="o">=</span> <span class="n">transitions</span><span class="o">.</span><span class="n">inputs</span><span class="o">.</span><span class="n">components</span><span class="p">[</span><span class="s2">"ion"</span><span class="p">]</span>
+
+    <span class="c1"># the energy of a photon is in inverse proportion to its wavelength, so</span>
+    <span class="c1"># this is in proportion to the photons of each transition</span>
+    <span class="n">photons</span> <span class="o">=</span> <span class="n">transitions</span><span class="o">.</span><span class="n">outputs</span> <span class="o">*</span> <span class="n">wavelength</span>
+
+    <span class="n">ratio</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="k">for</span> <span class="n">name</span> <span class="ow">in</span> <span class="n">ions</span><span class="p">:</span>
+        <span class="n">where</span> <span class="o">=</span> <span class="n">ion</span> <span class="o">==</span> <span class="n">name</span>
+        <span class="n">photons_ion</span> <span class="o">=</span> <span class="n">photons</span><span class="p">[</span><span class="n">where</span><span class="p">]</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="n">np</span><span class="o">.</span><span class="n">all</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">isfinite</span><span class="p">(</span><span class="n">photons_ion</span><span class="o">.</span><span class="n">ndarray</span><span class="p">)):</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
+                <span class="sa">f</span><span class="s2">"The lines of the ion </span><span class="si">{</span><span class="n">name</span><span class="si">!r}</span><span class="s2"> cannot be computed at every "</span>
+                <span class="sa">f</span><span class="s2">"temperature, as when one of the temperatures is outside "</span>
+                <span class="sa">f</span><span class="s2">"those at which CHIANTI tabulates how much of its element "</span>
+                <span class="sa">f</span><span class="s2">"is in that ion."</span>
+            <span class="p">)</span>
+        <span class="k">if</span> <span class="n">photons_ion</span><span class="o">.</span><span class="n">size</span> <span class="o">==</span> <span class="mi">0</span> <span class="ow">or</span> <span class="ow">not</span> <span class="n">photons_ion</span><span class="o">.</span><span class="n">max</span><span class="p">()</span><span class="o">.</span><span class="n">ndarray</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
+                <span class="sa">f</span><span class="s2">"The ion </span><span class="si">{</span><span class="n">name</span><span class="si">!r}</span><span class="s2"> emits no line between </span><span class="si">{</span><span class="n">wavelength_min</span><span class="si">}</span><span class="s2"> "</span>
+                <span class="sa">f</span><span class="s2">"and </span><span class="si">{</span><span class="n">wavelength_max</span><span class="si">}</span><span class="s2">."</span>
+            <span class="p">)</span>
+        <span class="n">ratio</span> <span class="o">=</span> <span class="n">ratio</span> <span class="o">+</span> <span class="n">where</span> <span class="o">*</span> <span class="p">(</span><span class="n">photons</span> <span class="o">/</span> <span class="n">photons_ion</span><span class="o">.</span><span class="n">max</span><span class="p">())</span>
+    <span class="n">ratio</span> <span class="o">=</span> <span class="n">ratio</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="n">u</span><span class="o">.</span><span class="n">dimensionless_unscaled</span><span class="p">)</span><span class="o">.</span><span class="n">value</span>
+
+    <span class="n">result</span> <span class="o">=</span> <span class="n">na</span><span class="o">.</span><span class="n">FunctionArray</span><span class="p">(</span>
+        <span class="n">inputs</span><span class="o">=</span><span class="n">transitions</span><span class="o">.</span><span class="n">inputs</span><span class="p">,</span>
+        <span class="n">outputs</span><span class="o">=</span><span class="n">ratio</span><span class="p">,</span>
+    <span class="p">)</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="n">result</span><span class="p">[</span><span class="n">ratio</span> <span class="o">&gt;</span> <span class="n">fraction_min</span><span class="p">]</span>
+
+    <span class="n">order</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">argsort</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">inputs</span><span class="o">.</span><span class="n">components</span><span class="p">[</span><span class="s2">"wavelength"</span><span class="p">],</span> <span class="n">axis</span><span class="o">=</span><span class="n">axis_line</span><span class="p">)</span>
+
+    <span class="k">return</span> <span class="n">result</span><span class="p">[</span><span class="n">order</span><span class="p">]</span></div>
+
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_database</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span> <span class="o">|</span> <span class="nb">str</span><span class="p">]:</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    Identify the CHIANTI database which :mod:`fiasco` computes from.</span>
+
+<span class="sd">    It is identified by the path of its file, the size of the file, and the</span>
+<span class="sd">    time the file was last written, so that another database, or the same</span>
+<span class="sd">    one built again, is another key of the cache.</span>
+<span class="sd">    """</span>
+    <span class="n">path</span> <span class="o">=</span> <span class="n">pathlib</span><span class="o">.</span><span class="n">Path</span><span class="p">(</span><span class="n">fiasco</span><span class="o">.</span><span class="n">defaults</span><span class="p">[</span><span class="s2">"hdf5_dbase_root"</span><span class="p">])</span>
+    <span class="n">status</span> <span class="o">=</span> <span class="n">path</span><span class="o">.</span><span class="n">stat</span><span class="p">()</span>
+    <span class="k">return</span> <span class="nb">dict</span><span class="p">(</span>
+        <span class="n">database</span><span class="o">=</span><span class="nb">str</span><span class="p">(</span><span class="n">path</span><span class="p">),</span>
+        <span class="n">database_size</span><span class="o">=</span><span class="n">status</span><span class="o">.</span><span class="n">st_size</span><span class="p">,</span>
+        <span class="n">database_modified</span><span class="o">=</span><span class="n">status</span><span class="o">.</span><span class="n">st_mtime_ns</span><span class="p">,</span>
+    <span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_quiet_sun</span><span class="p">(</span><span class="n">axis</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">na</span><span class="o">.</span><span class="n">ScalarArray</span><span class="p">,</span> <span class="n">na</span><span class="o">.</span><span class="n">ScalarArray</span><span class="p">]:</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    Read the temperatures of the quiet Sun and its emission measure at each.</span>
+
+<span class="sd">    They are those of the differential emission measure of the quiet Sun in</span>
+<span class="sd">    the CHIANTI database, a table of the logarithms of the temperature and</span>
+<span class="sd">    of the differential emission measure.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    axis</span>
+<span class="sd">        The name of the axis of the temperatures.</span>
+<span class="sd">    """</span>
+    <span class="n">path</span> <span class="o">=</span> <span class="n">pathlib</span><span class="o">.</span><span class="n">Path</span><span class="p">(</span><span class="n">fiasco</span><span class="o">.</span><span class="n">defaults</span><span class="p">[</span><span class="s2">"ascii_dbase_root"</span><span class="p">])</span> <span class="o">/</span> <span class="s2">"dem/quiet_sun.dem"</span>
+
+    <span class="n">rows</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">path</span><span class="o">.</span><span class="n">read_text</span><span class="p">()</span><span class="o">.</span><span class="n">splitlines</span><span class="p">():</span>
+        <span class="n">fields</span> <span class="o">=</span> <span class="n">row</span><span class="o">.</span><span class="n">split</span><span class="p">()</span>
+        <span class="c1"># the table ends at a row which holds -1 alone, and notes follow it</span>
+        <span class="k">if</span> <span class="n">fields</span> <span class="o">==</span> <span class="p">[</span><span class="s2">"-1"</span><span class="p">]:</span>
+            <span class="k">break</span>
+        <span class="n">rows</span><span class="o">.</span><span class="n">append</span><span class="p">([</span><span class="nb">float</span><span class="p">(</span><span class="n">field</span><span class="p">)</span> <span class="k">for</span> <span class="n">field</span> <span class="ow">in</span> <span class="n">fields</span><span class="p">])</span>
+    <span class="n">log_temperature</span><span class="p">,</span> <span class="n">log_dem</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">rows</span><span class="p">)</span><span class="o">.</span><span class="n">T</span>
+
+    <span class="n">temperature</span> <span class="o">=</span> <span class="mi">10</span><span class="o">**</span><span class="n">log_temperature</span> <span class="o">*</span> <span class="n">u</span><span class="o">.</span><span class="n">K</span>
+    <span class="n">dem</span> <span class="o">=</span> <span class="mi">10</span><span class="o">**</span><span class="n">log_dem</span> <span class="o">/</span> <span class="p">(</span><span class="n">u</span><span class="o">.</span><span class="n">cm</span><span class="o">**</span><span class="mi">5</span> <span class="o">*</span> <span class="n">u</span><span class="o">.</span><span class="n">K</span><span class="p">)</span>
+
+    <span class="c1"># the differential emission measure is for each kelvin, and the width of</span>
+    <span class="c1"># each bin is known in the logarithm of the temperature</span>
+    <span class="n">width</span> <span class="o">=</span> <span class="n">temperature</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">log</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">gradient</span><span class="p">(</span><span class="n">log_temperature</span><span class="p">)</span>
+    <span class="n">emission_measure</span> <span class="o">=</span> <span class="p">(</span><span class="n">dem</span> <span class="o">*</span> <span class="n">width</span><span class="p">)</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="mi">1</span> <span class="o">/</span> <span class="n">u</span><span class="o">.</span><span class="n">cm</span><span class="o">**</span><span class="mi">5</span><span class="p">)</span>
+
+    <span class="k">return</span> <span class="p">(</span>
+        <span class="n">na</span><span class="o">.</span><span class="n">ScalarArray</span><span class="p">(</span><span class="n">temperature</span><span class="p">,</span> <span class="n">axes</span><span class="o">=</span><span class="n">axis</span><span class="p">),</span>
+        <span class="n">na</span><span class="o">.</span><span class="n">ScalarArray</span><span class="p">(</span><span class="n">emission_measure</span><span class="p">,</span> <span class="n">axes</span><span class="o">=</span><span class="n">axis</span><span class="p">),</span>
+    <span class="p">)</span>
+
+
+<span class="nd">@esis</span><span class="o">.</span><span class="n">memory</span><span class="o">.</span><span class="n">cache</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">_transitions</span><span class="p">(</span>
+    <span class="n">ions</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">],</span>
+    <span class="n">wavelength_min</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span>
+    <span class="n">wavelength_max</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span>
+    <span class="n">temperature</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span>
+    <span class="n">emission_measure</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span>
+    <span class="n">pressure</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span>
+    <span class="n">abundance</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span>
+    <span class="n">versions</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="kc">None</span> <span class="o">|</span> <span class="nb">int</span> <span class="o">|</span> <span class="nb">str</span><span class="p">],</span>
+    <span class="n">axis_temperature</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span>
+    <span class="n">axis_line</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">na</span><span class="o">.</span><span class="n">FunctionArray</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    Compute and remember every transition of some ions between two wavelengths.</span>
+
+<span class="sd">    They take seconds for each ion, so they are cached. Everything they</span>
+<span class="sd">    depend on is an argument, so that it is part of the key the cache is</span>
+<span class="sd">    looked up by.</span>
+<span class="sd">    The key holds the numbers of a quantity and not its units, so every</span>
+<span class="sd">    quantity is a number in a unit which is fixed here.</span>
+<span class="sd">    ``versions`` is not read here: it holds the versions of :mod:`fiasco`</span>
+<span class="sd">    and :mod:`utu`, and the CHIANTI database they compute from, any of which</span>
+<span class="sd">    can change the result.</span>
+
+<span class="sd">    Returns the transitions as :func:`utu.spectrum.lines` returns them,</span>
+<span class="sd">    with the intensity of each as the output.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    ions</span>
+<span class="sd">        The ions to compute the transitions of.</span>
+<span class="sd">    wavelength_min</span>
+<span class="sd">        The shortest wavelength of the transitions to compute, in angstroms.</span>
+<span class="sd">    wavelength_max</span>
+<span class="sd">        The longest wavelength of the transitions to compute, in angstroms.</span>
+<span class="sd">    temperature</span>
+<span class="sd">        The temperatures of the plasma, in kelvin.</span>
+<span class="sd">    emission_measure</span>
+<span class="sd">        The emission measure of the plasma at each temperature,</span>
+<span class="sd">        in centimeters to the power of -5.</span>
+<span class="sd">    pressure</span>
+<span class="sd">        The constant pressure of the plasma,</span>
+<span class="sd">        in kelvin for each cubic centimeter.</span>
+<span class="sd">    abundance</span>
+<span class="sd">        The abundances, by their name in :mod:`fiasco`.</span>
+<span class="sd">    versions</span>
+<span class="sd">        The versions of the packages and the database the result depends on.</span>
+<span class="sd">    axis_temperature</span>
+<span class="sd">        The name of the axis of temperature.</span>
+<span class="sd">    axis_line</span>
+<span class="sd">        The name of the axis along the transitions.</span>
+
+<span class="sd">    Raises</span>
+<span class="sd">    ------</span>
+<span class="sd">    ValueError</span>
+<span class="sd">        If no transition of one of the ions is computed.</span>
+<span class="sd">    """</span>
+    <span class="n">t</span> <span class="o">=</span> <span class="n">na</span><span class="o">.</span><span class="n">ScalarArray</span><span class="p">(</span><span class="n">temperature</span> <span class="o">*</span> <span class="n">u</span><span class="o">.</span><span class="n">K</span><span class="p">,</span> <span class="n">axes</span><span class="o">=</span><span class="n">axis_temperature</span><span class="p">)</span>
+
+    <span class="n">result</span> <span class="o">=</span> <span class="n">utu</span><span class="o">.</span><span class="n">spectrum</span><span class="o">.</span><span class="n">lines</span><span class="p">(</span>
+        <span class="n">temperature</span><span class="o">=</span><span class="n">t</span><span class="p">,</span>
+        <span class="n">density</span><span class="o">=</span><span class="n">pressure</span> <span class="o">*</span> <span class="n">u</span><span class="o">.</span><span class="n">K</span> <span class="o">/</span> <span class="n">u</span><span class="o">.</span><span class="n">cm</span><span class="o">**</span><span class="mi">3</span> <span class="o">/</span> <span class="n">t</span><span class="p">,</span>
+        <span class="n">emission_measure</span><span class="o">=</span><span class="n">na</span><span class="o">.</span><span class="n">ScalarArray</span><span class="p">(</span>
+            <span class="n">ndarray</span><span class="o">=</span><span class="n">emission_measure</span> <span class="o">/</span> <span class="n">u</span><span class="o">.</span><span class="n">cm</span><span class="o">**</span><span class="mi">5</span><span class="p">,</span>
+            <span class="n">axes</span><span class="o">=</span><span class="n">axis_temperature</span><span class="p">,</span>
+        <span class="p">),</span>
+        <span class="n">wavelength_min</span><span class="o">=</span><span class="n">wavelength_min</span> <span class="o">*</span> <span class="n">u</span><span class="o">.</span><span class="n">AA</span><span class="p">,</span>
+        <span class="n">wavelength_max</span><span class="o">=</span><span class="n">wavelength_max</span> <span class="o">*</span> <span class="n">u</span><span class="o">.</span><span class="n">AA</span><span class="p">,</span>
+        <span class="n">ions</span><span class="o">=</span><span class="n">ions</span><span class="p">,</span>
+        <span class="n">abundance</span><span class="o">=</span><span class="n">abundance</span><span class="p">,</span>
+        <span class="n">axis_temperature</span><span class="o">=</span><span class="n">axis_temperature</span><span class="p">,</span>
+        <span class="n">axis</span><span class="o">=</span><span class="n">axis_line</span><span class="p">,</span>
+    <span class="p">)</span>
+
+    <span class="c1"># An ion which could not be computed is left out of the transitions, as</span>
+    <span class="c1"># one with no transition is, and it may be computed the next time. An</span>
+    <span class="c1"># error is not cached, so the transitions are never kept without it.</span>
+    <span class="n">ion</span> <span class="o">=</span> <span class="n">result</span><span class="o">.</span><span class="n">inputs</span><span class="o">.</span><span class="n">components</span><span class="p">[</span><span class="s2">"ion"</span><span class="p">]</span><span class="o">.</span><span class="n">ndarray</span>
+    <span class="k">for</span> <span class="n">name</span> <span class="ow">in</span> <span class="n">ions</span><span class="p">:</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="n">np</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">ion</span> <span class="o">==</span> <span class="n">name</span><span class="p">):</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
+                <span class="sa">f</span><span class="s2">"The ion </span><span class="si">{</span><span class="n">name</span><span class="si">!r}</span><span class="s2"> emits no line between </span><span class="si">{</span><span class="n">wavelength_min</span><span class="si">}</span><span class="s2"> "</span>
+                <span class="sa">f</span><span class="s2">"Angstrom and </span><span class="si">{</span><span class="n">wavelength_max</span><span class="si">}</span><span class="s2"> Angstrom."</span>
+            <span class="p">)</span>
+
+    <span class="k">return</span> <span class="n">result</span>
+</pre></div>
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  
+  <script defer src="../../../../../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17"></script>
+<script defer src="../../../../../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2025, Roy T. Smart, Charles C. Kankelborg, Jacob D. Parker.
+      <br/>
+    
+  </p>
+</div>
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.26.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

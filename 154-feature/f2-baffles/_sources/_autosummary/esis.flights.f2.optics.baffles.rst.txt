@@ -1,0 +1,8 @@
+baffles
+=======
+
+.. currentmodule:: esis.flights.f2.optics
+
+.. autofunction:: esis.flights.f2.optics.baffles
+
+    .. autolink-examples:: esis.flights.f2.optics.baffles

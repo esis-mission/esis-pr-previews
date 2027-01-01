@@ -1,0 +1,8 @@
+lines
+=====
+
+.. currentmodule:: esis.flights.f1.spectrum
+
+.. autofunction:: esis.flights.f1.spectrum.lines
+
+    .. autolink-examples:: esis.flights.f1.spectrum.lines
